@@ -1,0 +1,12 @@
+# Build from source. Exclude local credentials, notes, test output and bundles.
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!server.mjs
+!game/**/*.js
+!game/*.html
+!game/*.css
+!game/*.svg
+!tools/build.mjs
+!deploy/check.mjs

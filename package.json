@@ -1,0 +1,32 @@
+{
+  "name": "pamali-desa-tanpa-nama",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A procedural Javanese survival horror game for one to four players.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "test:voice": "node tests/voice.mjs",
+    "test:party": "node tests/voice.mjs --four",
+    "test:mobile": "node tests/mobile.mjs",
+    "test:standalone": "node tests/standalone.mjs",
+    "test:portable": "node tests/portable.mjs",
+    "test:all": "npm test && npm run build && npm run test:browser && npm run test:mobile && npm run test:party && npm run test:standalone && npm run test:portable",
+    "benchmark": "node tests/benchmark.mjs",
+    "benchmark:drive": "node tests/benchmark-drive.mjs",
+    "lan": "node server.mjs --lan"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "three": "0.188.0",
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "playwright": "1.66.1"
+  }
+}

@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T07:28:14Z",
+  "title": "Design System: PAMALI — Desa Tanpa Nama",
+  "extensions": {
+    "colorMeta": {
+      "blood": {
+        "role": "primary",
+        "displayName": "Thread red",
+        "tonalRamp": [
+          "oklch(15% 0.0326 30.50)",
+          "oklch(26% 0.0669 30.50)",
+          "oklch(38% 0.1093 30.50)",
+          "oklch(49% 0.1533 30.50)",
+          "oklch(61% 0.1631 30.50)",
+          "oklch(72% 0.1256 30.50)",
+          "oklch(84% 0.0717 30.50)",
+          "oklch(95% 0.0212 30.50)"
+        ]
+      },
+      "marker": {
+        "role": "primary",
+        "displayName": "Seal red",
+        "tonalRamp": [
+          "oklch(15% 0.0345 30.22)",
+          "oklch(26% 0.0708 30.22)",
+          "oklch(38% 0.1157 30.22)",
+          "oklch(49% 0.1623 30.22)",
+          "oklch(61% 0.1726 30.22)",
+          "oklch(72% 0.1329 30.22)",
+          "oklch(84% 0.0760 30.22)",
+          "oklch(95% 0.0224 30.22)"
+        ]
+      },
+      "choice": {
+        "role": "primary",
+        "displayName": "Red lacquer",
+        "tonalRamp": [
+          "oklch(15% 0.0244 29.62)",
+          "oklch(26% 0.0499 29.62)",
+          "oklch(38% 0.0816 29.62)",
+          "oklch(49% 0.1145 29.62)",
+          "oklch(61% 0.1218 29.62)",
+          "oklch(72% 0.0938 29.62)",
+          "oklch(84% 0.0536 29.62)",
+          "oklch(95% 0.0158 29.62)"
+        ]
+      },
+      "choice-hover": {
+        "role": "primary",
+        "displayName": "Lit lacquer",
+        "tonalRamp": [
+          "oklch(15% 0.0295 30.31)",
+          "oklch(26% 0.0605 30.31)",
+          "oklch(38% 0.0989 30.31)",
+          "oklch(49% 0.1388 30.31)",
+          "oklch(61% 0.1476 30.31)",
+          "oklch(72% 0.1137 30.31)",
+          "oklch(84% 0.0649 30.31)",
+          "oklch(95% 0.0192 30.31)"
+        ]
+      },
+      "choice-text": {
+        "role": "primary",
+        "displayName": "Lamp ivory",
+        "tonalRamp": [
+          "oklch(15% 0.0076 81.52)",
+          "oklch(26% 0.0155 81.52)",
+          "oklch(38% 0.0253 81.52)",
+          "oklch(49% 0.0355 81.52)",
+          "oklch(61% 0.0378 81.52)",
+          "oklch(72% 0.0291 81.52)",
+          "oklch(84% 0.0166 81.52)",
+          "oklch(95% 0.0049 81.52)"
+        ]
+      },
+      "ember": {
+        "role": "secondary",
+        "displayName": "Ember",
+        "tonalRamp": [
+          "oklch(15% 0.0228 46.80)",
+          "oklch(26% 0.0468 46.80)",
+          "oklch(38% 0.0765 46.80)",
+          "oklch(49% 0.1074 46.80)",
+          "oklch(61% 0.1142 46.80)",
+          "oklch(72% 0.0880 46.80)",
+          "oklch(84% 0.0503 46.80)",
+          "oklch(95% 0.0149 46.80)"
+        ]
+      },
+      "brass": {
+        "role": "secondary",
+        "displayName": "Brass",
+        "tonalRamp": [
+          "oklch(15% 0.0160 79.55)",
+          "oklch(26% 0.0327 79.55)",
+          "oklch(38% 0.0535 79.55)",
+          "oklch(49% 0.0750 79.55)",
+          "oklch(61% 0.0798 79.55)",
+          "oklch(72% 0.0615 79.55)",
+          "oklch(84% 0.0351 79.55)",
+          "oklch(95% 0.0104 79.55)"
+        ]
+      },
+      "player": {
+        "role": "secondary",
+        "displayName": "Map gold",
+        "tonalRamp": [
+          "oklch(15% 0.0184 85.67)",
+          "oklch(26% 0.0378 85.67)",
+          "oklch(38% 0.0617 85.67)",
+          "oklch(49% 0.0866 85.67)",
+          "oklch(61% 0.0922 85.67)",
+          "oklch(72% 0.0710 85.67)",
+          "oklch(84% 0.0405 85.67)",
+          "oklch(95% 0.0120 85.67)"
+        ]
+      },
+      "teammate": {
+        "role": "tertiary",
+        "displayName": "Map jade",
+        "tonalRamp": [
+          "oklch(15% 0.0111 175.30)",
+          "oklch(26% 0.0227 175.30)",
+          "oklch(38% 0.0370 175.30)",
+          "oklch(49% 0.0520 175.30)",
+          "oklch(61% 0.0553 175.30)",
+          "oklch(72% 0.0426 175.30)",
+          "oklch(84% 0.0243 175.30)",
+          "oklch(95% 0.0072 175.30)"
+        ]
+      },
+      "down": {
+        "role": "tertiary",
+        "displayName": "Injury red",
+        "tonalRamp": [
+          "oklch(15% 0.0351 30.91)",
+          "oklch(26% 0.0720 30.91)",
+          "oklch(38% 0.1176 30.91)",
+          "oklch(49% 0.1650 30.91)",
+          "oklch(61% 0.1756 30.91)",
+          "oklch(72% 0.1352 30.91)",
+          "oklch(84% 0.0773 30.91)",
+          "oklch(95% 0.0228 30.91)"
+        ]
+      },
+      "voice-live": {
+        "role": "tertiary",
+        "displayName": "Live green",
+        "tonalRamp": [
+          "oklch(15% 0.0102 157.91)",
+          "oklch(26% 0.0210 157.91)",
+          "oklch(38% 0.0343 157.91)",
+          "oklch(49% 0.0481 157.91)",
+          "oklch(61% 0.0512 157.91)",
+          "oklch(72% 0.0394 157.91)",
+          "oklch(84% 0.0225 157.91)",
+          "oklch(95% 0.0067 157.91)"
+        ]
+      },
+      "road-fog": {
+        "role": "neutral",
+        "displayName": "Road mist",
+        "tonalRamp": [
+          "oklch(15% 0.0069 224.74)",
+          "oklch(26% 0.0142 224.74)",
+          "oklch(38% 0.0232 224.74)",
+          "oklch(49% 0.0325 224.74)",
+          "oklch(61% 0.0346 224.74)",
+          "oklch(72% 0.0266 224.74)",
+          "oklch(84% 0.0152 224.74)",
+          "oklch(95% 0.0045 224.74)"
+        ]
+      },
+      "house-fog": {
+        "role": "neutral",
+        "displayName": "House mist",
+        "tonalRamp": [
+          "oklch(15% 0.0065 235.03)",
+          "oklch(26% 0.0133 235.03)",
+          "oklch(38% 0.0217 235.03)",
+          "oklch(49% 0.0304 235.03)",
+          "oklch(61% 0.0323 235.03)",
+          "oklch(72% 0.0249 235.03)",
+          "oklch(84% 0.0142 235.03)",
+          "oklch(95% 0.0042 235.03)"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "tonalRamp": [
+          "oklch(15% 0.0019 223.64)",
+          "oklch(26% 0.0038 223.64)",
+          "oklch(38% 0.0062 223.64)",
+          "oklch(49% 0.0087 223.64)",
+          "oklch(61% 0.0093 223.64)",
+          "oklch(72% 0.0071 223.64)",
+          "oklch(84% 0.0041 223.64)",
+          "oklch(95% 0.0012 223.64)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Old paper",
+        "tonalRamp": [
+          "oklch(15% 0.0037 86.15)",
+          "oklch(26% 0.0076 86.15)",
+          "oklch(38% 0.0124 86.15)",
+          "oklch(49% 0.0175 86.15)",
+          "oklch(61% 0.0186 86.15)",
+          "oklch(72% 0.0143 86.15)",
+          "oklch(84% 0.0082 86.15)",
+          "oklch(95% 0.0024 86.15)"
+        ]
+      },
+      "dim": {
+        "role": "neutral",
+        "displayName": "Faded paper",
+        "tonalRamp": [
+          "oklch(15% 0.0031 110.96)",
+          "oklch(26% 0.0063 110.96)",
+          "oklch(38% 0.0102 110.96)",
+          "oklch(49% 0.0144 110.96)",
+          "oklch(61% 0.0153 110.96)",
+          "oklch(72% 0.0118 110.96)",
+          "oklch(84% 0.0067 110.96)",
+          "oklch(95% 0.0020 110.96)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule ink",
+        "tonalRamp": [
+          "oklch(15% 0.0062 119.54 / 0.1961)",
+          "oklch(26% 0.0128 119.54 / 0.1961)",
+          "oklch(38% 0.0209 119.54 / 0.1961)",
+          "oklch(49% 0.0293 119.54 / 0.1961)",
+          "oklch(61% 0.0312 119.54 / 0.1961)",
+          "oklch(72% 0.0240 119.54 / 0.1961)",
+          "oklch(84% 0.0137 119.54 / 0.1961)",
+          "oklch(95% 0.0041 119.54 / 0.1961)"
+        ]
+      },
+      "menu-idle": {
+        "role": "neutral",
+        "displayName": "Old limewash",
+        "tonalRamp": [
+          "oklch(15% 0.0025 101.53)",
+          "oklch(26% 0.0051 101.53)",
+          "oklch(38% 0.0084 101.53)",
+          "oklch(49% 0.0117 101.53)",
+          "oklch(61% 0.0125 101.53)",
+          "oklch(72% 0.0096 101.53)",
+          "oklch(84% 0.0055 101.53)",
+          "oklch(95% 0.0016 101.53)"
+        ]
+      },
+      "menu-active": {
+        "role": "neutral",
+        "displayName": "Lit limewash",
+        "tonalRamp": [
+          "oklch(15% 0.0060 83.63)",
+          "oklch(26% 0.0123 83.63)",
+          "oklch(38% 0.0201 83.63)",
+          "oklch(49% 0.0282 83.63)",
+          "oklch(61% 0.0300 83.63)",
+          "oklch(72% 0.0231 83.63)",
+          "oklch(84% 0.0132 83.63)",
+          "oklch(95% 0.0039 83.63)"
+        ]
+      },
+      "panel-text": {
+        "role": "neutral",
+        "displayName": "Panel text",
+        "tonalRamp": [
+          "oklch(15% 0.0025 91.53)",
+          "oklch(26% 0.0052 91.53)",
+          "oklch(38% 0.0084 91.53)",
+          "oklch(49% 0.0118 91.53)",
+          "oklch(61% 0.0126 91.53)",
+          "oklch(72% 0.0097 91.53)",
+          "oklch(84% 0.0055 91.53)",
+          "oklch(95% 0.0016 91.53)"
+        ]
+      },
+      "field-ink": {
+        "role": "neutral",
+        "displayName": "Ink wash",
+        "tonalRamp": [
+          "oklch(15% 0.0024 205.73 / 0.8902)",
+          "oklch(26% 0.0050 205.73 / 0.8902)",
+          "oklch(38% 0.0082 205.73 / 0.8902)",
+          "oklch(49% 0.0114 205.73 / 0.8902)",
+          "oklch(61% 0.0122 205.73 / 0.8902)",
+          "oklch(72% 0.0094 205.73 / 0.8902)",
+          "oklch(84% 0.0054 205.73 / 0.8902)",
+          "oklch(95% 0.0016 205.73 / 0.8902)"
+        ]
+      },
+      "field-text": {
+        "role": "neutral",
+        "displayName": "Field text",
+        "tonalRamp": [
+          "oklch(15% 0.0045 80.68)",
+          "oklch(26% 0.0092 80.68)",
+          "oklch(38% 0.0150 80.68)",
+          "oklch(49% 0.0210 80.68)",
+          "oklch(61% 0.0224 80.68)",
+          "oklch(72% 0.0172 80.68)",
+          "oklch(84% 0.0099 80.68)",
+          "oklch(95% 0.0029 80.68)"
+        ]
+      },
+      "tile-ink": {
+        "role": "neutral",
+        "displayName": "Tile wash",
+        "tonalRamp": [
+          "oklch(15% 0.0047 95.41 / 0.0431)",
+          "oklch(26% 0.0096 95.41 / 0.0431)",
+          "oklch(38% 0.0157 95.41 / 0.0431)",
+          "oklch(49% 0.0221 95.41 / 0.0431)",
+          "oklch(61% 0.0235 95.41 / 0.0431)",
+          "oklch(72% 0.0181 95.41 / 0.0431)",
+          "oklch(84% 0.0103 95.41 / 0.0431)",
+          "oklch(95% 0.0031 95.41 / 0.0431)"
+        ]
+      },
+      "tile-text": {
+        "role": "neutral",
+        "displayName": "Tile text",
+        "tonalRamp": [
+          "oklch(15% 0.0036 92.69)",
+          "oklch(26% 0.0074 92.69)",
+          "oklch(38% 0.0120 92.69)",
+          "oklch(49% 0.0169 92.69)",
+          "oklch(61% 0.0180 92.69)",
+          "oklch(72% 0.0138 92.69)",
+          "oklch(84% 0.0079 92.69)",
+          "oklch(95% 0.0023 92.69)"
+        ]
+      },
+      "inline-text": {
+        "role": "neutral",
+        "displayName": "Quiet text",
+        "tonalRamp": [
+          "oklch(15% 0.0027 102.05)",
+          "oklch(26% 0.0056 102.05)",
+          "oklch(38% 0.0091 102.05)",
+          "oklch(49% 0.0128 102.05)",
+          "oklch(61% 0.0136 102.05)",
+          "oklch(72% 0.0105 102.05)",
+          "oklch(84% 0.0060 102.05)",
+          "oklch(95% 0.0018 102.05)"
+        ]
+      },
+      "icon": {
+        "role": "neutral",
+        "displayName": "Pewter",
+        "tonalRamp": [
+          "oklch(15% 0.0026 126.41)",
+          "oklch(26% 0.0054 126.41)",
+          "oklch(38% 0.0088 126.41)",
+          "oklch(49% 0.0123 126.41)",
+          "oklch(61% 0.0131 126.41)",
+          "oklch(72% 0.0101 126.41)",
+          "oklch(84% 0.0058 126.41)",
+          "oklch(95% 0.0017 126.41)"
+        ]
+      },
+      "touch": {
+        "role": "neutral",
+        "displayName": "Touch wash",
+        "tonalRamp": [
+          "oklch(15% 0.0022 219.32 / 0.3882)",
+          "oklch(26% 0.0044 219.32 / 0.3882)",
+          "oklch(38% 0.0073 219.32 / 0.3882)",
+          "oklch(49% 0.0102 219.32 / 0.3882)",
+          "oklch(61% 0.0108 219.32 / 0.3882)",
+          "oklch(72% 0.0083 219.32 / 0.3882)",
+          "oklch(84% 0.0048 219.32 / 0.3882)",
+          "oklch(95% 0.0014 219.32 / 0.3882)"
+        ]
+      },
+      "key-ink": {
+        "role": "neutral",
+        "displayName": "Key wash",
+        "tonalRamp": [
+          "oklch(15% 0.0029 212.62 / 0.4392)",
+          "oklch(26% 0.0060 212.62 / 0.4392)",
+          "oklch(38% 0.0097 212.62 / 0.4392)",
+          "oklch(49% 0.0137 212.62 / 0.4392)",
+          "oklch(61% 0.0146 212.62 / 0.4392)",
+          "oklch(72% 0.0112 212.62 / 0.4392)",
+          "oklch(84% 0.0064 212.62 / 0.4392)",
+          "oklch(95% 0.0019 212.62 / 0.4392)"
+        ]
+      },
+      "key-text": {
+        "role": "neutral",
+        "displayName": "Key label",
+        "tonalRamp": [
+          "oklch(15% 0.0038 93.67)",
+          "oklch(26% 0.0078 93.67)",
+          "oklch(38% 0.0128 93.67)",
+          "oklch(49% 0.0180 93.67)",
+          "oklch(61% 0.0191 93.67)",
+          "oklch(72% 0.0147 93.67)",
+          "oklch(84% 0.0084 93.67)",
+          "oklch(95% 0.0025 93.67)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "menu": {
+        "displayName": "Menu choice",
+        "purpose": "Navigation over the road."
+      },
+      "headline": {
+        "displayName": "Dialog heading",
+        "purpose": "Titles in the journal, lobby and settings."
+      },
+      "title": {
+        "displayName": "Section title",
+        "purpose": "Repair lists, note sections and join forms."
+      },
+      "place": {
+        "displayName": "Place name",
+        "purpose": "Location and current stretch of road."
+      },
+      "action": {
+        "displayName": "Primary action",
+        "purpose": "The filled dialog button."
+      },
+      "body": {
+        "displayName": "Dialog body",
+        "purpose": "Controls, instructions and lists."
+      },
+      "field": {
+        "displayName": "Field value",
+        "purpose": "Text entry and selects."
+      },
+      "hud": {
+        "displayName": "Gameplay text",
+        "purpose": "Objective and travel information."
+      },
+      "key": {
+        "displayName": "Keyboard hint",
+        "purpose": "Individual keycaps."
+      }
+    },
+    "shadows": [
+      {
+        "name": "wordmark",
+        "value": "0 7px 12px #0008",
+        "purpose": "Drop shadow behind the cut letters."
+      },
+      {
+        "name": "menu",
+        "value": "0 2px 7px #000",
+        "purpose": "Text against foliage."
+      },
+      {
+        "name": "dialog",
+        "value": "0 2px 6px #0006",
+        "purpose": "Soft edge behind dialog text."
+      },
+      {
+        "name": "hud",
+        "value": "0 1px 3px #000, 0 2px 12px #000c",
+        "purpose": "Text against changing scenery."
+      },
+      {
+        "name": "dashboard",
+        "value": "0 0 14px 6px #04090ad9",
+        "purpose": "Backdrop under grouped driving hints."
+      },
+      {
+        "name": "dashboard-split",
+        "value": "0 0 12px 6px #03080ad1",
+        "purpose": "Independent backdrops around the instrument panel."
+      }
+    ],
+    "motion": [
+      {
+        "name": "selection",
+        "value": "padding .22s cubic-bezier(.16,1,.3,1), color .16s",
+        "purpose": "Indent and illuminate the selected menu action."
+      },
+      {
+        "name": "selection-marker",
+        "value": "opacity .18s, transform .19s",
+        "purpose": "Reveal the seal from 8px to the left."
+      },
+      {
+        "name": "arrive",
+        "value": ".23s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Enter from 9px below with 5px blur and 60% opacity."
+      },
+      {
+        "name": "location",
+        "value": "1s ease-out",
+        "purpose": "Use the same entrance for the place name."
+      },
+      {
+        "name": "control",
+        "value": "color .15s, border-color .15s, background-color .15s",
+        "purpose": "Primary, tile and inline dialog actions."
+      },
+      {
+        "name": "gauge",
+        "value": "width .09s linear",
+        "purpose": "Update fear, exertion and held actions."
+      },
+      {
+        "name": "reduced",
+        "value": "none",
+        "purpose": "Disable CSS animations and transitions under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow-max",
+        "value": "500px"
+      },
+      {
+        "name": "stack-journal-max",
+        "value": "700px"
+      },
+      {
+        "name": "spirit-controls-max",
+        "value": "720px"
+      },
+      {
+        "name": "portrait-menu-max",
+        "value": "760px"
+      },
+      {
+        "name": "wide-dashboard-min",
+        "value": "970px"
+      },
+      {
+        "name": "short-touch-landscape-height-max",
+        "value": "490px"
+      },
+      {
+        "name": "short-dialog-height-max",
+        "value": "560px"
+      },
+      {
+        "name": "short-landscape-menu-height-max",
+        "value": "575px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Main menu",
+      "kind": "nav",
+      "refersTo": "menu-choice",
+      "description": "The selected line opens space for a red seal.",
+      "html": "<nav class=\"ds-menu\" aria-label=\"Main menu\"><button class=\"ds-option\"><svg class=\"ds-seal\" width=\"40\" height=\"30\" viewBox=\"0 0 40 30\" fill=\"none\" aria-hidden=\"true\"><path d=\"M0 15h40M25 3l10 12-10 12-10-12Z\" stroke=\"currentColor\"/><path d=\"m25 7 6 8-6 8-6-8Z\" fill=\"currentColor\"/><path d=\"M25 0v30\" stroke=\"currentColor\"/></svg>New Game</button><button class=\"ds-option\"><svg class=\"ds-seal\" width=\"40\" height=\"30\" viewBox=\"0 0 40 30\" fill=\"none\" aria-hidden=\"true\"><path d=\"M0 15h40M25 3l10 12-10 12-10-12Z\" stroke=\"currentColor\"/><path d=\"m25 7 6 8-6 8-6-8Z\" fill=\"currentColor\"/><path d=\"M25 0v30\" stroke=\"currentColor\"/></svg>Co-op</button><button class=\"ds-option\"><svg class=\"ds-seal\" width=\"40\" height=\"30\" viewBox=\"0 0 40 30\" fill=\"none\" aria-hidden=\"true\"><path d=\"M0 15h40M25 3l10 12-10 12-10-12Z\" stroke=\"currentColor\"/><path d=\"m25 7 6 8-6 8-6-8Z\" fill=\"currentColor\"/><path d=\"M25 0v30\" stroke=\"currentColor\"/></svg>How to Play</button><button class=\"ds-option\"><svg class=\"ds-seal\" width=\"40\" height=\"30\" viewBox=\"0 0 40 30\" fill=\"none\" aria-hidden=\"true\"><path d=\"M0 15h40M25 3l10 12-10 12-10-12Z\" stroke=\"currentColor\"/><path d=\"m25 7 6 8-6 8-6-8Z\" fill=\"currentColor\"/><path d=\"M25 0v30\" stroke=\"currentColor\"/></svg>Settings</button><button class=\"ds-option\"><svg class=\"ds-seal\" width=\"40\" height=\"30\" viewBox=\"0 0 40 30\" fill=\"none\" aria-hidden=\"true\"><path d=\"M0 15h40M25 3l10 12-10 12-10-12Z\" stroke=\"currentColor\"/><path d=\"m25 7 6 8-6 8-6-8Z\" fill=\"currentColor\"/><path d=\"M25 0v30\" stroke=\"currentColor\"/></svg>Credits</button></nav>",
+      "css": ".ds-menu{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(1px,.45vh,7px);margin-left:.22em}.ds-option{border:0; padding:0; background:transparent; cursor:pointer; touch-action:manipulation;font:400 clamp(14px,1.9vh,17px)/1.58 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif);border-radius:0;display:flex; align-items:center; position:relative; min-height:clamp(41px,5.8vh,70px); padding-right:2em; color:#c2c1b8; text-align:left; font:400 clamp(18px,min(1.73vw,3vh),32px)/1.3 var(--serif,Georgia,\"Times New Roman\",serif); text-shadow:0 2px 7px #000; letter-spacing:.074em; transition:padding .22s cubic-bezier(.16,1,.3,1),color .16s;}.ds-seal{position:absolute; left:-8px; opacity:0; color:#cf4938; transform:translateX(-8px); transition:opacity .18s,transform .19s}:is(.ds-option:is(:hover,:focus-visible),.ds-menu:not(:has(:hover,:focus-visible)) .ds-option:first-child){color:#fff4df; padding-left:46px; outline:0}:is(.ds-option:is(:hover,:focus-visible),.ds-menu:not(:has(:hover,:focus-visible)) .ds-option:first-child) .ds-seal{opacity:1; transform:none}:is(.ds-option:is(:hover,:focus-visible),.ds-menu:not(:has(:hover,:focus-visible)) .ds-option:first-child)::after{content:\"\"; position:absolute; left:48px; right:12px; bottom:4px; height:1px; background:linear-gradient(90deg,#bd4d39aa,transparent)}@media(max-width:760px) and (orientation:portrait){.ds-option{min-height:clamp(39px,5.85vh,61px);font-size:21px}}@media(prefers-reduced-motion:reduce){.ds-option,.ds-seal{transition:none}}"
+    },
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Commits the main choice in a dialog.",
+      "html": "<button class=\"ds-choice\">Create room</button>",
+      "css": ".ds-choice{border:0; padding:0; background:transparent; cursor:pointer; touch-action:manipulation;font:400 clamp(14px,1.9vh,17px)/1.58 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif);border-radius:0;transition:color .15s,border-color .15s,background-color .15s;display:inline-flex; align-items:center; justify-content:center; background:#832c22; border:1px solid #b04e3d; padding:.64em 1.69em; min-height:45px; font:normal 17px var(--serif,Georgia,\"Times New Roman\",serif); letter-spacing:.048em; color:#fff0d6; text-shadow:0 1px 2px #39130c}.ds-choice:focus-visible{outline:1px solid var(--ember,#ed9a71); outline-offset:5px}.ds-choice:disabled{opacity:.44; cursor:default}.ds-choice:hover{background:#a53729; border-color:#d16c4f}@media(prefers-reduced-motion:reduce){.ds-choice{transition:none}}@media(max-width:700px){.ds-choice{padding:10px 15px}}"
+    },
+    {
+      "name": "Outlined action",
+      "kind": "button",
+      "refersTo": "button-tile",
+      "description": "Offers another route or a puzzle choice.",
+      "html": "<button class=\"ds-tile\">Join room</button>",
+      "css": ".ds-tile{border:0; padding:0; background:transparent; cursor:pointer; touch-action:manipulation;font:400 clamp(14px,1.9vh,17px)/1.58 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif);border-radius:0;transition:color .15s,border-color .15s,background-color .15s;display:flex; align-items:center; justify-content:center; padding:.71em 1.13em; border:1px solid #aaac9663; color:#e5e1d4; background:#9894840b; min-height:46px}.ds-tile:focus-visible{outline:1px solid var(--ember,#ed9a71); outline-offset:5px}.ds-tile:disabled{opacity:.44; cursor:default}.ds-tile:hover{border-color:#d1b797; color:#ffe8b3; background:#a2896222}@media(prefers-reduced-motion:reduce){.ds-tile{transition:none}}@media(max-width:700px){.ds-tile{padding:10px 15px}}"
+    },
+    {
+      "name": "Inline action",
+      "kind": "button",
+      "refersTo": "button-inline",
+      "description": "Returns to the previous view.",
+      "html": "<button class=\"ds-inline\">Cancel</button>",
+      "css": ".ds-inline{border:0; padding:0; background:transparent; cursor:pointer; touch-action:manipulation;font:400 clamp(14px,1.9vh,17px)/1.58 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif);border-radius:0;transition:color .15s,border-color .15s,background-color .15s;color:#d4d3c9; font-size:15px; min-height:40px; text-align:left; padding:.4em 0}.ds-inline:focus-visible{outline:1px solid var(--ember,#ed9a71); outline-offset:5px}.ds-inline:disabled{opacity:.44; cursor:default}.ds-inline:hover{color:#ffc496}@media(prefers-reduced-motion:reduce){.ds-inline{transition:none}}"
+    },
+    {
+      "name": "Sound control",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "A line icon for the menu footer.",
+      "html": "<button class=\"ds-icon\" aria-label=\"Toggle sound\"><svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M3 9v6h4l5 4V5L7 9H3zm13 0a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12\"/></svg></button>",
+      "css": ".ds-icon{border:0; padding:0; background:transparent; cursor:pointer; touch-action:manipulation;font:400 clamp(14px,1.9vh,17px)/1.58 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif);border-radius:0;width:42px; height:42px; display:inline-grid; place-items:center; color:#c5c9c0; transition:color .15s}.ds-icon:focus-visible{outline:1px solid var(--ember,#ed9a71); outline-offset:5px}.ds-icon:disabled{opacity:.44; cursor:default}.ds-icon:hover{color:#ffcfaa}@media(prefers-reduced-motion:reduce){.ds-icon{transition:none}}.ds-icon:focus-visible{color:#ffcfaa}"
+    },
+    {
+      "name": "Room code",
+      "kind": "input",
+      "refersTo": "text-input",
+      "description": "Accepts the five characters the host shares.",
+      "html": "<label class=\"ds-field\"><span>Room code</span><input type=\"text\" maxlength=\"5\" placeholder=\"ABCDE\" spellcheck=\"false\" autocomplete=\"off\"></label>",
+      "css": ".ds-field{font:400 clamp(14px,1.9vh,17px)/1.58 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif);color:#dcd9d0;display:grid; grid-template-columns:minmax(112px,1fr) minmax(138px,1.15fr); align-items:center; gap:1em; min-height:51px; border-bottom:1px solid var(--line,#b3b9a332); padding:7px 0}.ds-field input{font:inherit;box-sizing:border-box;border:1px solid #9f9c825e; padding:10px 11px; min-width:0; width:100%; background:#0d1516e3; letter-spacing:.035em; border-radius:1px; color:#e8dfd0; accent-color:#bf6045; font-size:16px; caret-color:#edac7c; user-select:text;text-transform:uppercase; letter-spacing:.22em}.ds-field input::placeholder{color:#b7b5a9; opacity:1}.ds-field input:focus-visible{outline:1px solid var(--ember,#ed9a71); outline-offset:5px}.ds-field input:hover{border-color:#b39970}@media(max-width:700px){.ds-field{gap:8px;font-size:14px}}"
+    },
+    {
+      "name": "Volume slider",
+      "kind": "input",
+      "refersTo": "slider-thumb",
+      "description": "The diamond thumb marks the setting on a narrow track.",
+      "html": "<label class=\"ds-range\"><span>Master volume</span><input type=\"range\" min=\"0\" max=\"100\" value=\"68\"></label>",
+      "css": ".ds-range{font:400 clamp(14px,1.9vh,17px)/1.58 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif);color:#dcd9d0;display:grid; grid-template-columns:minmax(112px,1fr) minmax(138px,1.15fr); align-items:center; gap:1em; min-height:51px; border-bottom:1px solid var(--line,#b3b9a332); padding:7px 0}.ds-range input{appearance:none; height:3px; width:100%; margin:0; background:#bfb69660; cursor:pointer; border-radius:0; accent-color:#c18659; touch-action:none}.ds-range input:focus-visible{outline:1px solid var(--ember,#ed9a71); outline-offset:5px}.ds-range input:hover{border-color:#b39970}.ds-range input::-webkit-slider-thumb{appearance:none; background:#debd87; width:11px; height:11px; transform:rotate(45deg)}.ds-range input::-moz-range-thumb{background:#debd87; width:11px; height:11px; border:0; border-radius:0; transform:rotate(45deg)}"
+    },
+    {
+      "name": "Journal shortcut",
+      "kind": "custom",
+      "refersTo": "keycap",
+      "description": "A keycap paired with its on-foot command.",
+      "html": "<span class=\"ds-guide\"><kbd>Tab</kbd> Field journal</span>",
+      "css": ".ds-guide{color:#d5d6c9;font:400 clamp(13px,1.76vh,18px)/1.35 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif);text-shadow:0 1px 3px #000,0 2px 12px #000c}.ds-guide kbd{display:inline-grid; place-items:center; font:500 .87em/1 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif); border:1px solid #c6c6b791; padding:.28em .42em; border-radius:3px; min-width:1.65em; font-variant-numeric:tabular-nums; color:#ece8da; background:#07101270; letter-spacing:.02em;margin-right:6px}"
+    },
+    {
+      "name": "Push to talk",
+      "kind": "button",
+      "refersTo": "button-talk",
+      "description": "Hold the lobby microphone button to speak.",
+      "html": "<button class=\"ds-talk\"><svg aria-hidden=\"true\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/><path d=\"M5 11a7 7 0 0 0 14 0m-7 7v4m-4 0h8\"/></svg> Hold to talk</button>",
+      "css": ".ds-talk{border:0; padding:0; background:transparent; cursor:pointer; touch-action:manipulation;font:400 clamp(14px,1.9vh,17px)/1.58 var(--text,\"Trebuchet MS\",\"Segoe UI\",sans-serif);border-radius:0;transition:color .15s,border-color .15s,background-color .15s;display:flex; align-items:center; justify-content:center; padding:.71em 1.13em; border:1px solid #aaac9663; color:#e5e1d4; background:#9894840b; min-height:46px;touch-action:none; gap:10px; width:100%}.ds-talk:focus-visible{outline:1px solid var(--ember,#ed9a71); outline-offset:5px}.ds-talk:disabled{opacity:.44; cursor:default}.ds-talk:hover{border-color:#d1b797; color:#ffe8b3; background:#a2896222}.ds-talk:active{background:#426450; color:#faf4dd}@media(prefers-reduced-motion:reduce){.ds-talk{transition:none}}@media(max-width:700px){.ds-talk{padding:10px 15px}}"
+    },
+    {
+      "name": "Touch actions",
+      "kind": "button",
+      "refersTo": "button-touch",
+      "description": "The larger hand identifies the interaction control.",
+      "html": "<div class=\"ds-touch\"><button aria-label=\"Flashlight\"><svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M4 4v7l5 2 6 6 4-4-6-6-2-5H4Zm7 10 3-3M2 2h6M2 2v6\"/></svg></button><button aria-label=\"Knock\"><svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8 11V6c0-2 3-2 3 0v4-6c0-2 3-2 3 0v6-4c0-2 3-2 3 0v5-3c0-2 3-2 3 0v6l-3 6h-7l-5-7q-1-4 3-2ZM2 3l3 2M1 9h3\"/></svg></button><button aria-label=\"Interact\"><svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M5 12v-4q1-2 3 0v4-8q1-2 3 0v8-9q2-2 3 0v9-7q2-2 3 0v9l2-3q3-2 3 1l-4 8q-4 4-10 0L3 14q-1-4 2-2Z\"/></svg></button></div>",
+      "css": ".ds-touch{display:grid;grid-template-columns:48px 48px 60px;align-items:center;gap:12px;color:var(--paper,#e9e3d6)}.ds-touch button{border:0; padding:0; background:transparent; cursor:pointer; touch-action:manipulation;color:inherit;pointer-events:auto; touch-action:none; border:1px solid #dbceb38c; background:#070d0f63; border-radius:50%; display:grid; place-items:center; width:48px; height:48px}.ds-touch button:last-child{grid-column:3; width:60px; height:60px; border-color:#ecc48c; background:#451f19b8}.ds-touch button:focus-visible{outline:1px solid var(--ember,#ed9a71); outline-offset:5px}.ds-touch button:active,.ds-touch button[aria-pressed=true]{color:#ffc186; border-color:#ffc186; background:#4e2919c9}@media(max-width:500px){.ds-touch{grid-template-columns:42px 42px 50px;gap:7px}.ds-touch button{width:42px;height:42px}.ds-touch button:last-child{width:50px;height:50px}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The village gate in the rain",
+    "overview": "Desa Sukamaju is visible before the player moves. Fog softens the road beyond the gate. Two lamps pick out the wet wood and paving. The interface takes its colors from those lights, the old lettering overhead and a red thread tied into a seal.\n\nKeep the way ahead visible. A player can glance at a place name or the dashboard without losing sight of the road. When the player stops to study a clue, soften the village behind the text. Even with the journal open, the player can see where the lamps are.",
+    "keyCharacteristics": [
+      "Procedural scenery, weather and carved lettering.",
+      "Cool mist around small pools of lamplight.",
+      "A red diamond that moves with the menu selection.",
+      "Fine rules, square controls and a clear line of sight."
+    ],
+    "rules": [
+      {
+        "name": "The Selection Rule",
+        "body": "Pair the change from gray to ivory with a diamond, an indent and a fading underline so the selected line remains recognizable without color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lettering Rule",
+        "body": "Keep the cuts and stains in the wordmark. Set instructions and names in clean type. Let players select and copy the room code.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sightline Rule",
+        "body": "Keep persistent information at the edges. Reserve the center for aim, nearby interactions and temporary cues.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do draw scenery, spirits and the title in code.",
+      "Do keep the road and instrument needles visible between driving controls.",
+      "Do reinforce important state changes with a symbol, text or a change of position."
+    ],
+    "donts": [
+      "Don't package reference photographs as game artwork.",
+      "Don't apply weathering to form values, dialogue captions or instructions.",
+      "Don't place a transient message over a puzzle control or dialog heading."
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+name: pamali
+
+services:
+  game:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PAMALI_PORT:-4176}:4173"
+    environment:
+      PUBLIC_ORIGIN: "${PAMALI_ORIGIN-https://horror.alfino.dev}"
+      PAMALI_STUN: "${PAMALI_STUN-stun:stun.cloudflare.com:3478}"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
